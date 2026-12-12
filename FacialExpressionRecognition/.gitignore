@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+dataset/*
+!dataset/.gitkeep
+model/*
+!model/.gitkeep
+!model/emotion_model_quantized.tflite
